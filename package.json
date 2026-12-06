@@ -1,0 +1,24 @@
+{
+  "name": "ciphermesh",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Serverless end-to-end encrypted peer-to-peer WebRTC chat using Trystero (Nostr strategy), Tailwind CSS, Web Crypto AES-GCM, and local IndexedDB history.",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "build": "tsc --noEmit",
+    "start": "node server.ts",
+    "lint": "eslint server.ts"
+  },
+  "dependencies": {
+    "@eslint/js": "^10.0.1",
+    "@google/genai": "^3.7.0",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
+    "express": "^5.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "5.8.3",
+    "typescript-eslint": "^8.74.0"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "CipherMesh",
+  "description": "Serverless end-to-end encrypted peer-to-peer WebRTC chat using Trystero (Nostr strategy), Tailwind CSS, Web Crypto AES-GCM, and local IndexedDB history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
